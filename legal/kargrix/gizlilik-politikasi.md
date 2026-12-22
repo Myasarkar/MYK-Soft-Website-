@@ -37,7 +37,7 @@ Oyun verileriniz **satılmaz**.
 Oyun verileriniz önce cihazınızda saklanır. Yukarıdaki amaçlar için, **bizim adımıza veri işleyen bir bulut hizmet sağlayıcısının** sunucularına şifreli bağlantı (HTTPS) üzerinden gönderilir. Hizmet sağlayıcı verileri yalnızca bizim talimatımızla ve bu hizmeti sunmak için işler. Sunucular yurt dışında bulunabilir; bu durumda aktarım, sağlayıcının veri koruma taahhütleri kapsamında yapılır.
 
 **Kullanılan hizmet sağlayıcılar:**
-- **Google Firebase** (Google LLC / Google Ireland Ltd.): Analytics (oyun istatistikleri), Crashlytics (çökme kayıtları), Cloud Firestore (bölüm başına çözüm süresi dağılımı; kişiyle ilişkilendirilmeden, yalnızca sayaç olarak tutulur, Avrupa Birliği'ndeki sunucularda). [Firebase gizlilik bilgileri](https://firebase.google.com/support/privacy)
+- **Google Firebase** (Google LLC / Google Ireland Ltd.): Analytics (oyun istatistikleri), Crashlytics (çökme kayıtları), Cloud Firestore (bölüm başına çözüm süresi dağılımı; kişiyle ilişkilendirilmeden, yalnızca sayaç olarak tutulur, Avrupa Birliği'ndeki sunucularda), Remote Config (oyun ayarlarının, örneğin reklam sıklığının, uzaktan güncellenmesi ve farklı ayarların oyuncu grupları arasında karşılaştırılması; bunun için Firebase kurulum kimliği kullanılır). [Firebase gizlilik bilgileri](https://firebase.google.com/support/privacy)
 - **Google AdMob** (Google LLC): reklam gösterimi. [Google'ın reklam ortaklarının verileri nasıl kullandığı](https://policies.google.com/technologies/partner-sites)
 - **Google Play Faturalandırma** (Google LLC): uygulama içi satın almalar. Ödeme bilgileriniz Google tarafından işlenir, bize iletilmez.
 
@@ -55,7 +55,7 @@ KVKK'nın 11. maddesi kapsamında verilerinizin işlenip işlenmediğini öğren
 Kargrix 13 yaş ve üzeri kullanıcılar için tasarlanmıştır. 13 yaşından küçük çocuklardan bilerek veri toplamayız. Böyle bir durumu fark ederseniz bize yazın; veriler silinir.
 
 ## 7. İzinler
-Uygulama **internet** (oyun verileri, reklamlar ve satın almalar için), **reklam kimliği** (AdMob için), **Google Play faturalandırma** ve **titreşim** (karga konduğunda kısa titreşim; ayarlardan kapatılabilir) izinlerini kullanır. Konum, kamera, mikrofon, rehber veya dosya erişimi izni istemez.
+Uygulama **internet** (oyun verileri, reklamlar ve satın almalar için), **reklam kimliği** (AdMob için), **Google Play faturalandırma**, **titreşim** (karga konduğunda kısa titreşim; ayarlardan kapatılabilir) ve **bildirim** (Günün Bulmacası çözülmediyse günde en fazla bir hatırlatma; telefonda oluşturulur, bunun için veri gönderilmez; Ayarlar → Günlük hatırlatma ile veya Android ayarlarından kapatılabilir) izinlerini kullanır. Uygulama ayrıca belirli bölümlerden sonra Google Play'in kendi değerlendirme penceresini gösterebilir; bu pencerede verdiğiniz puan ve yorum doğrudan Google Play'e iletilir, bize ulaşmaz. Konum, kamera, mikrofon, rehber veya dosya erişimi izni istemez.
 
 ## 8. Reklamlar ve satın almalar
 Oyunda Google AdMob reklamları gösterilir: bölüm aralarında geçiş reklamı ve isteğe bağlı olarak izlenen, hak kazandıran ödüllü reklam. AdMob, reklam göstermek ve ölçmek için reklam kimliğini ve cihaz bilgilerini kullanabilir. Avrupa Ekonomik Alanı ve Birleşik Krallık'taki kullanıcılardan kişiselleştirilmiş reklam için ayrıca izin istenir. Reklam kimliğinizi Android ayarlarından (Gizlilik → Reklamlar) sıfırlayabilir veya silebilirsiniz.
