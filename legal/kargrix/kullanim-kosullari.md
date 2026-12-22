@@ -12,20 +12,26 @@ Kargrix'i kişisel ve ticari olmayan amaçlarla, kendi cihazlarınızda oynayabi
 ## 2. Fikri mülkiyet
 Oyunun adı, karga çizimleri, bulmacaları, sesleri, metinleri ve kodu MYKSoft'a aittir. Kural yapısı (satır, sütun ve renk bölgesi başına bir nesne yerleştirme) genel bir mantık bulmacası türüdür; Kargrix'in içeriği bu tür için özgün olarak hazırlanmıştır.
 
-## 3. Oyun içi puanlar ve haklar
-Puanlar, sıralama, lig, seriler, albüm kartları ve güçlendirici hakları (İpucu, Geri al, Karga aç) yalnızca oyun içinde geçerlidir; para değeri yoktur, nakde çevrilemez ve devredilemez. Cihaz değişikliği, uygulamanın kaldırılması veya verilerin silinmesi durumunda bu bilgiler kaybolur.
+## 3. Kullanıcı adı
+Seçtiğiniz kullanıcı adı sıralamada diğer oyunculara görünebilir. Başkalarını rahatsız eden, hakaret, nefret söylemi, gerçek kişi veya marka taklidi içeren adlar kullanılamaz; bu tür adlar değiştirilebilir veya kaldırılabilir.
 
-## 4. Ücretli içerik
+## 4. Oyun içi puanlar ve haklar
+Puanlar, sıralama, lig, seriler, albüm kartları ve güçlendirici hakları (İpucu, Geri al, Karga aç) yalnızca oyun içinde geçerlidir; para değeri yoktur, nakde çevrilemez ve devredilemez. Cihaz değişikliği, uygulamanın kaldırılması veya verilerin silinmesi durumunda bu bilgiler kaybolabilir.
+
+## 5. Kişisel veriler
+Verilerinizin nasıl işlendiği [Gizlilik Politikası](gizlilik-politikasi.md)'nda açıklanmıştır. Uygulamayı ilk açtığınızda bu metni ve Gizlilik Politikası'nı onaylamanız istenir.
+
+## 6. Ücretli içerik
 Bu sürümde ücretli içerik yoktur. İleride uygulama içi satın alma eklenirse fiyatlar ve koşullar satın alma ekranında ve Google Play üzerinden gösterilir; ödeme ve iade işlemleri Google Play kurallarına tabidir.
 
-## 5. Sorumluluk
+## 7. Sorumluluk
 Uygulama "olduğu gibi" sunulur. Kesintisiz veya hatasız çalışacağı garanti edilmez. Yasaların izin verdiği ölçüde MYKSoft, uygulamanın kullanımından doğabilecek dolaylı zararlardan sorumlu değildir.
 
-## 6. Değişiklikler
+## 8. Değişiklikler
 Bu koşullar güncellenebilir; güncel hali bu sayfada yayımlanır.
 
-## 7. Uygulanacak hukuk
+## 9. Uygulanacak hukuk
 Bu koşullar Türkiye Cumhuriyeti kanunlarına tabidir.
 
-## 8. İletişim
+## 10. İletişim
 **labmyk@gmail.com**
