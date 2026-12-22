@@ -11,9 +11,10 @@ Bu politika, Kargrix mobil oyununu kullanırken hangi verilerin toplandığını
 
 | Veri | Örnek | Zorunlu mu? |
 |---|---|---|
-| **Kullanıcı adı** | İlk açılışta yazdığınız takma ad | Evet (sıralamada görünür) |
+| **Kullanıcı adı** | İlk açılışta yazdığınız 2-6 harflik takma ad. Her ad tek bir oyuncuya ait olabilir. | Evet (sıralamada diğer oyunculara görünür) |
+| **Profil görünümü ve lig puanı** | Seçtiğiniz karga aksesuarı, o günkü lig puanınız ve ligi | Evet (sıralamada diğer oyunculara görünür) |
 | **Oyun sonuçları** | Oynanan bölüm, çözüm süresi, hata sayısı, ipucu / geri al / karga aç kullanımı, kazanılan puan, günlük bulmaca sonuçları, seriler, lig durumu | Evet |
-| **Uygulama kimliği** | Uygulamanın cihazınız için ürettiği rastgele oyuncu numarası. Adınızı, telefon numaranızı veya e-postanızı içermez. | Evet |
+| **Uygulama kimliği** | Uygulamanın cihazınız için ürettiği rastgele oyuncu numarası ve Firebase'in şifresiz (anonim) girişle verdiği oyuncu kimliği. Adınızı, telefon numaranızı veya e-postanızı içermez. | Evet |
 | **Cihaz bilgisi** | Telefon modeli, Android sürümü, uygulama sürümü, cihaz dili ve saat dilimi | Evet |
 | **Hata ve performans kayıtları** | Uygulama çökerse hatanın teknik kaydı | Evet |
 | **Reklam kimliği** | Android'in reklamlar için verdiği, ayarlardan sıfırlanabilen kimlik | Reklam gösterilirken |
@@ -26,7 +27,8 @@ Veriler gönderilirken, bağlantının kurulabilmesi için IP adresiniz hizmet s
 ## 2. Verilerin kullanım amaçları
 - **Size uygun bölümü seçmek:** Çözüm süreniz, hatalarınız ve ipucu kullanımınıza göre bir sonraki bölümün zorluğu ayarlanır.
 - **Karşılaştırmalı sonuçlar:** "Oyuncuların ilk %X'i içinde" gibi, sonucunuzun diğer oyuncularla karşılaştırılmasını hesaplamak.
-- **Sıralama ve ligler:** Kullanıcı adınız ve puanınızın sıralamada gösterilmesi.
+- **Sıralama ve ligler:** Günlük ligde (her gün Türkiye saatiyle 20.00'de yenilenir) kullanıcı adınız, karga aksesuarınız ve puanınız aynı ligdeki diğer oyunculara gösterilir. Sıralama dünya genelindedir. Lig gruplarındaki boş yerler, oyun tarafından oluşturulan bilgisayar oyuncularıyla doldurulabilir.
+- **Adın benzersiz olması ve kötüye kullanımın önlenmesi:** Aynı adın iki oyuncuya verilmemesi, uygunsuz adların ve hileli puanların engellenmesi.
 - **Oyunu iyileştirmek:** Hangi bölümlerin zor ya da kolay olduğunu anlamak, hataları bulup düzeltmek.
 
 - **Reklam göstermek:** Google AdMob aracılığıyla (bkz. 8. bölüm).
@@ -37,7 +39,7 @@ Oyun verileriniz **satılmaz**.
 Oyun verileriniz önce cihazınızda saklanır. Yukarıdaki amaçlar için, **bizim adımıza veri işleyen bir bulut hizmet sağlayıcısının** sunucularına şifreli bağlantı (HTTPS) üzerinden gönderilir. Hizmet sağlayıcı verileri yalnızca bizim talimatımızla ve bu hizmeti sunmak için işler. Sunucular yurt dışında bulunabilir; bu durumda aktarım, sağlayıcının veri koruma taahhütleri kapsamında yapılır.
 
 **Kullanılan hizmet sağlayıcılar:**
-- **Google Firebase** (Google LLC / Google Ireland Ltd.): Analytics (oyun istatistikleri), Crashlytics (çökme kayıtları), Cloud Firestore (bölüm başına çözüm süresi dağılımı; kişiyle ilişkilendirilmeden, yalnızca sayaç olarak tutulur, Avrupa Birliği'ndeki sunucularda), Remote Config (oyun ayarlarının, örneğin reklam sıklığının, uzaktan güncellenmesi ve farklı ayarların oyuncu grupları arasında karşılaştırılması; bunun için Firebase kurulum kimliği kullanılır). [Firebase gizlilik bilgileri](https://firebase.google.com/support/privacy)
+- **Google Firebase** (Google LLC / Google Ireland Ltd.): Analytics (oyun istatistikleri), Crashlytics (çökme kayıtları), Firebase Authentication (şifresiz anonim giriş; e-posta veya telefon istenmez), Cloud Firestore (günlük lig kayıtları: kullanıcı adı, aksesuar, lig ve puan; ayrılan kullanıcı adları; bölüm başına çözüm süresi dağılımı; kişiyle ilişkilendirilmeden, yalnızca sayaç olarak tutulur, Avrupa Birliği'ndeki sunucularda), Remote Config (oyun ayarlarının, örneğin reklam sıklığının, uzaktan güncellenmesi ve farklı ayarların oyuncu grupları arasında karşılaştırılması; bunun için Firebase kurulum kimliği kullanılır). [Firebase gizlilik bilgileri](https://firebase.google.com/support/privacy)
 - **Google AdMob** (Google LLC): reklam gösterimi. [Google'ın reklam ortaklarının verileri nasıl kullandığı](https://policies.google.com/technologies/partner-sites)
 - **Google Play Faturalandırma** (Google LLC): uygulama içi satın almalar. Ödeme bilgileriniz Google tarafından işlenir, bize iletilmez.
 
@@ -49,7 +51,7 @@ Veriler aktarım sırasında şifrelenir (HTTPS). Sunucudaki verilere yalnızca 
 ## 5. Haklarınız ve verilerin silinmesi
 KVKK'nın 11. maddesi kapsamında verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme ve itiraz etme haklarına sahipsiniz.
 - **Cihazdaki verileri silmek:** Uygulamada **Ayarlar → Verilerimi sil**. Ayrıca Android ayarlarından uygulama verilerini temizleyebilir veya uygulamayı kaldırabilirsiniz.
-- **Sunucudaki verileri silmek:** **labmyk@gmail.com** adresine, uygulamadaki kullanıcı adınızla birlikte "Kargrix veri silme talebi" konulu bir e-posta gönderin. Talebiniz en geç 30 gün içinde yerine getirilir.
+- **Sunucudaki verileri silmek:** **Ayarlar → Verilerimi sil** düğmesi, internet bağlantısı varsa lig kayıtlarınızı, ayrılan kullanıcı adınızı ve anonim oyuncu kimliğinizi sunucudan da siler. Diğer veriler (istatistik ve hata kayıtları) için **labmyk@gmail.com** adresine, kullanıcı adınızla birlikte "Kargrix veri silme talebi" konulu bir e-posta gönderin. Talebiniz en geç 30 gün içinde yerine getirilir.
 
 ## 6. Çocuklar
 Kargrix 13 yaş ve üzeri kullanıcılar için tasarlanmıştır. 13 yaşından küçük çocuklardan bilerek veri toplamayız. Böyle bir durumu fark ederseniz bize yazın; veriler silinir.

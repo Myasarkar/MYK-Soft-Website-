@@ -13,7 +13,7 @@ Kargrix'i kişisel ve ticari olmayan amaçlarla, kendi cihazlarınızda oynayabi
 Oyunun adı, karga çizimleri, bulmacaları, sesleri, metinleri ve kodu MYKSoft'a aittir. Kural yapısı (satır, sütun ve renk bölgesi başına bir nesne yerleştirme) genel bir mantık bulmacası türüdür; Kargrix'in içeriği bu tür için özgün olarak hazırlanmıştır.
 
 ## 3. Kullanıcı adı
-Seçtiğiniz kullanıcı adı sıralamada diğer oyunculara görünebilir. Başkalarını rahatsız eden, hakaret, nefret söylemi, gerçek kişi veya marka taklidi içeren adlar kullanılamaz; bu tür adlar değiştirilebilir veya kaldırılabilir.
+Kullanıcı adı 2-6 harften oluşur ve her ad yalnızca bir oyuncuya aittir. Seçtiğiniz ad, karga aksesuarınız ve lig puanınız günlük ligde diğer oyunculara görünür. Başkalarını rahatsız eden, hakaret, nefret söylemi, gerçek kişi veya marka taklidi içeren adlar kullanılamaz; bu tür adlar değiştirilebilir veya kaldırılabilir.
 
 ## 4. Oyun içi puanlar ve haklar
 Puanlar, sıralama, lig, seriler, albüm kartları ve güçlendirici hakları (İpucu, Geri al, Karga aç) yalnızca oyun içinde geçerlidir; para değeri yoktur, nakde çevrilemez ve devredilemez. Cihaz değişikliği, uygulamanın kaldırılması veya verilerin silinmesi durumunda bu bilgiler kaybolabilir.
