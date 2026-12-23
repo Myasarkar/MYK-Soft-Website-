@@ -1,6 +1,6 @@
 # Kargrix – Gizlilik Politikası
 
-**Yürürlük tarihi:** 22 Aralık 2026
+**Yürürlük tarihi:** 23 Aralık 2026
 **Geliştirici (veri sorumlusu):** MYKSoft (Mustafa Yaşar Kar)
 **İletişim:** labmyk@gmail.com
 **Uygulama:** Kargrix (Android paket adı: `com.myksoft.kargrix`)
@@ -60,7 +60,7 @@ KVKK'nın 11. maddesi kapsamında verilerinizin işlenip işlenmediğini öğren
 Kargrix 13 yaş ve üzeri kullanıcılar için tasarlanmıştır. 13 yaşından küçük çocuklardan bilerek veri toplamayız. Böyle bir durumu fark ederseniz bize yazın; veriler silinir.
 
 ## 7. İzinler
-Uygulama **internet** (oyun verileri, reklamlar ve satın almalar için), **reklam kimliği** (AdMob için), **Google Play faturalandırma**, **titreşim** (karga konduğunda kısa titreşim; ayarlardan kapatılabilir) ve **bildirim** (Günün Bulmacası çözülmediyse günde en fazla bir hatırlatma; telefonda oluşturulur, bunun için veri gönderilmez; Profil → Günlük hatırlatma ile veya Android ayarlarından kapatılabilir) izinlerini kullanır. Uygulama ayrıca belirli bölümlerden sonra Google Play'in kendi değerlendirme penceresini gösterebilir; bu pencerede verdiğiniz puan ve yorum doğrudan Google Play'e iletilir, bize ulaşmaz. Konum, kamera, mikrofon, rehber veya dosya erişimi izni istemez.
+Uygulama **internet** (oyun verileri, reklamlar ve satın almalar için), **reklam kimliği** (AdMob için), **Google Play faturalandırma**, **titreşim** (karga konduğunda kısa titreşim; ayarlardan kapatılabilir) ve **bildirim** (günlük ligde geçildiğinizde, lig bitmek üzereyken ve Günün Bulmacası çözülmediyse, toplam günde en fazla iki bildirim; telefonda oluşturulur, bunun için sizden ek veri toplanmaz, yalnızca ligdeki güncel puanlar sunucudan okunabilir; Profil → Lig bildirimleri ve Günlük hatırlatma ile veya Android ayarlarından ayrı ayrı kapatılabilir) izinlerini kullanır. Uygulama ayrıca belirli bölümlerden sonra Google Play'in kendi değerlendirme penceresini gösterebilir; bu pencerede verdiğiniz puan ve yorum doğrudan Google Play'e iletilir, bize ulaşmaz. Konum, kamera, mikrofon, rehber veya dosya erişimi izni istemez.
 
 ## 8. Reklamlar ve satın almalar
 Oyunda Google AdMob reklamları gösterilir: bölüm aralarında geçiş reklamı ve isteğe bağlı olarak izlenen, hak kazandıran ödüllü reklam. AdMob, reklam göstermek ve ölçmek için reklam kimliğini ve cihaz bilgilerini kullanabilir. Avrupa Ekonomik Alanı ve Birleşik Krallık'taki kullanıcılardan kişiselleştirilmiş reklam için ayrıca izin istenir. Reklam kimliğinizi Android ayarlarından (Gizlilik → Reklamlar) sıfırlayabilir veya silebilirsiniz.
@@ -77,7 +77,7 @@ Bu politika değişirse güncel hali bu sayfada yayımlanır, yürürlük tarihi
 
 # Kargrix – Privacy Policy (English summary)
 
-**Effective date:** December 22, 2026 · **Developer / data controller:** MYKSoft (Mustafa Yaşar Kar) · **Contact:** labmyk@gmail.com
+**Effective date:** December 23, 2026 · **Developer / data controller:** MYKSoft (Mustafa Yaşar Kar) · **Contact:** labmyk@gmail.com
 
 **Data collected:** the 2–6 letter nickname you choose (unique, shown to other players in the daily league), your crow accessory, daily league points and league, gameplay results (levels played, solve times, mistakes, use of hints/undo/reveal, points, daily puzzle results, streaks, league status), a random app-generated player ID and an anonymous Firebase Authentication ID, device information (model, Android version, app version, language, time zone), crash/performance logs, the advertising ID (when ads are shown) and purchase information (which product you bought and the Google Play purchase token; we never receive your payment details). If you choose to sign in with Google, we also process your email address, Google account name, profile picture address and account ID, and store your game save (progress, points, items, streaks, settings) on the server so it can be restored; this is optional and never shown to other players. Without Google sign-in we do **not** collect your real name or email. We never collect your phone number, contacts, photos, precise location, microphone or camera data. We never receive your Google password.
 
@@ -87,4 +87,4 @@ Bu politika değişirse güncel hali bu sayfada yayımlanır, yürürlük tarihi
 
 **Your rights / deletion:** **Profile → Delete my data** in the app deletes on-device data and, when online, also deletes your league records, reserved nickname and player ID from the server, plus your saved game and sign-in record if you used Google. If the app is no longer installed, use the [deletion page](veri-silme.md). For other data (analytics and crash logs), email **labmyk@gmail.com** with your nickname and the subject "Kargrix data deletion request"; we act within 30 days.
 
-**Children:** intended for users aged 13 and over. **Permissions:** internet, advertising ID, Google Play billing, vibration (can be turned off in the Profile tab) and notifications (at most one daily reminder if the Daily Puzzle is unsolved; created on the device, can be turned off). The app may show Google Play's own in-app review dialog; your rating goes directly to Google Play. No location, camera, microphone, contacts or file access permissions are requested.
+**Children:** intended for users aged 13 and over. **Permissions:** internet, advertising ID, Google Play billing, vibration (can be turned off in the Profile tab) and notifications (when you are passed in the daily league, when the league is about to end, and if the Daily Puzzle is unsolved; at most two per day in total; created on the device, no additional data is collected, only current league scores may be read from the server; each type can be turned off). The app may show Google Play's own in-app review dialog; your rating goes directly to Google Play. No location, camera, microphone, contacts or file access permissions are requested.
